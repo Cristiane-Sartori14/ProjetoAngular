@@ -119,6 +119,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "M1-exemplo01"
+    }
+  },
+  "defaultProject": "M1-exemplo01",
+  "cli": {
+    "analytics": false
+  }
 }
